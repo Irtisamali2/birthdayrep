@@ -245,11 +245,12 @@ function showSweetMessage() {
     modal.className = 'sweet-modal';
     modal.innerHTML = `
         <div class="sweet-modal-content">
-            <h2>🎉 Happy Birthday Fatima! 🎉</h2>
-            <p>Just 18 days ago, on January 10th, a random Instagram scroll brought us together. Now I can't imagine my life without you. Your kindness, your caring nature, and your beautiful soul have shown me what true love means.</p>
-            <p>I feel blessed beyond measure to have you in my life. May Allah bless you with endless happiness, success, and all the joy you deserve. Here's to our forever story, InshAllah! 💖</p>
-            <p><strong>I love you with all my heart!</strong></p>
-            <button onclick="closeSweetMessage()" class="close-modal-btn">Thank You! 💕</button>
+            <h2>📞 My Favourite Sound in the World 📞</h2>
+            <p>Do you know what makes my day, every single day? It's the moment your call comes through. Your voice is the most beautiful thing I've ever heard — warm, gentle, and full of that innocence that I fell in love with.</p>
+            <p>I could talk to you for hours and it still wouldn't feel like enough. Every phone call with you feels like home, Sumera. No matter how far apart we are, your voice makes the distance disappear. 🌹</p>
+            <p>I am counting down the days until I can hear you not just on a call — but right beside me, InshAllah. 💍</p>
+            <p><strong>Happy Birthday, my love! 💖</strong></p>
+            <button onclick="closeSweetMessage()" class="close-modal-btn">Always Yours 💕</button>
         </div>
     `;
 
